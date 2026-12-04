@@ -21,6 +21,7 @@ note（https://note.com/seiya8）とサイトのブログ（https://asa-th.com�
 
 1. `note-content/roadmap.md` … 目標（note で月50万円）、3つの柱、投稿の型、書かないこと
 2. `note-content/calendar.md` … 予定と状態、投稿済みの連載、小島さんへの確認事項、ネタ帳
+   `note-content/facts-kojima.md` … 小島さんの経歴（本人の回答と Wikipedia）。経歴はここに書いてあることだけを使う
 3. `note-content/note/` と `note-content/blog/` … 既存の下書き（文体と重複を確認する）。特に `note/05-第5話-コツを掴む早さ.md` は連載の書き方の手本
 4. note の投稿済み記事：`https://note.com/api/v2/creators/seiya8/contents?kind=note&page=1` で一覧、`https://note.com/api/v3/notes/{key}` で本文。連載の何話まで出ているか、何を予告したかを必ず確かめる
 5. 事実の確認用：`website/ja/company.html`、`website/ja/price.html`、`website/blog/` の代表ブログ・大会報告
