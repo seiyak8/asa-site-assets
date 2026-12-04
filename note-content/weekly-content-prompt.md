@@ -30,7 +30,10 @@ note（https://note.com/seiya8）とサイトのブログ（https://asa-th.com�
 
 - note 無料記事 3本（月：柱A、水：柱B、金：柱C）
 - note 有料記事 1本（土）。有料ラインより前に「この記事で手に入るもの」を箇条書きで置く
-- サイトのブログ記事 1本（日）。保護者向け、体験申込につなげる
+- サイトのブログ記事 1本（日）。保護者向け、体験申込につなげる。
+  `note-content/blog/` の下書き（.md）に加えて、`website/blog/_template.html` から HTML も作り、
+  `website/blog/index.html` の記事カードと `website/sitemap.xml` を更新する（手順は `website/README.md`）。
+  事実（料金・時間・会場）は `website/ja/price.html` と各クラスのページを正とする。[要確認] が残る記事は HTML にしない
 
 それぞれ `note-content/note/NN-タイトル.md`、`note-content/blog/YYYY-MM-DD-タイトル.md` に保存する。
 ファイルの先頭に、既存の下書きと同じ形のメタ情報（媒体・柱・価格・予定日・ハッシュタグ・次の一歩・状態）を付ける。
@@ -61,4 +64,6 @@ Codex が使える場合（`codex` コマンドがあり、ログイン済み）
 ### 出力
 
 1. 作業ブランチにコミットしてプッシュする（main には直接プッシュしない）
+   ブログの HTML を作った場合は、`python3 website/deploy.py` で**下書き公開だけ**行い、確認用の URL を報告に入れる。
+   `--prod`（本番公開）は Seiya さんの確認なしに実行しない
 2. 完了したら、Seiya さんの携帯へプッシュ通知する（「来週分の下書き5本ができました。[要確認] が N か所あります」など要点1行）
