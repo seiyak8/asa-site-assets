@@ -26,17 +26,24 @@ note（https://note.com/seiya8）とサイトのブログ（https://asa-th.com�
 4. note の投稿済み記事：`https://note.com/api/v2/creators/seiya8/contents?kind=note&page=1` で一覧、`https://note.com/api/v3/notes/{key}` で本文。連載の何話まで出ているか、何を予告したかを必ず確かめる
 5. 事実の確認用：`website/ja/company.html`、`website/ja/price.html`、`website/blog/` の代表ブログ・大会報告
 
-### 作るもの（次の月曜〜日曜の1週間分）
+### 作るもの（次の月・水・金の3日分）
 
-`calendar.md` の型に沿って：
+`calendar.md` と `social/README.md` の型に沿って：
 
-- note 無料記事 2本（月：柱A＝連載の次の話、木：子どもの運動能力シリーズか海外挑戦記事を交互）
-- 2027年3月以降は note 有料記事 1本（土）も。有料ラインより前に「この記事で手に入るもの」を箇条書きで置く
+- note 記事を月・水・金に1本ずつ（月：柱A＝連載の次の話、水：子どもの運動能力シリーズ、金：海外挑戦記事、または子どもの運動能力シリーズ）。下書き済みのものがあれば、それを使う。2027年3月以降は、うち1本を有料記事にしてよい（有料ラインより前に「この記事で手に入るもの」を箇条書きで置く）
+- SNS 投稿ファイル 3つ（`social/posts/YYYY-MM-DD.md`。Instagram・Facebook・Threads の文面と画像用のカード文言）
 - **AI・業務自動化・LINE自動返信の話は書かない**（2026-12-05 に Seiya さんの指示で柱から外した）
-- サイトのブログ記事 1本（日）。保護者向け、体験申込につなげる。
-  `note-content/blog/` の下書き（.md）に加えて、`website/blog/_template.html` から HTML も作り、
-  `website/blog/index.html` の記事カードと `website/sitemap.xml` を更新する（手順は `website/README.md`）。
-  事実（料金・時間・会場）は `website/ja/price.html` と各クラスのページを正とする。[要確認] が残る記事は HTML にしない
+- サイトのブログは、柱B の記事がサイト向きのときだけ追加で作る（`website/blog/_template.html`。手順は `website/README.md`。事実は `website/ja/price.html` と各クラスのページを正とする。[要確認] が残る記事は HTML にしない）
+
+### Claude と Codex の分担（`social/README.md` のとおり）
+
+1. **Claude**：その週の note 記事を書く（下書き済みなら、最新の事実と照らして整える）
+2. **Codex**：`social/posts/` の SNS 投稿ファイル3つを書く。形は既存の `social/posts/2026-12-14.md` に合わせる。あわせて Claude の記事をレビューする
+   - 実行例：`codex exec --sandbox workspace-write --skip-git-repo-check "（依頼文）" </dev/null`（**`</dev/null` を必ず付ける**。付けないと入力待ちで止まる）
+3. **Claude**：Codex の指摘を記事に反映し、Codex が書いた SNS 文面を note・サイト・`facts-kojima.md` と照らして事実確認・修正する
+4. どちらの確認も通ったら、投稿ファイルの `状態:` を `投稿予約OK` にする。`node social/make_cards.js YYYY-MM-DD` でカード画像も作る
+
+Codex が使えない（未インストール・未ログイン・利用上限）ときは、Claude が SNS の文面も書き、`状態:` は `投稿予約OK` にしたうえで、報告に「Codex 不在のため Claude のみで作成」と書く。
 
 それぞれ `note-content/note/NN-タイトル.md`、`note-content/blog/YYYY-MM-DD-タイトル.md` に保存する。
 ファイルの先頭に、既存の下書きと同じ形のメタ情報（媒体・連載 or 柱・価格・予定日・ハッシュタグ・見出し画像・状態・もとにした事実）を付ける。
@@ -60,15 +67,9 @@ note（https://note.com/seiya8）とサイトのブログ（https://asa-th.com�
 - スポンサー・取引先の契約内容（了承の記録がない限り）
 - 体力測定アプリのリポジトリの `0014_add_children.sql`（実名入り）は開かない
 
-### レビュー
-
-Codex が使える場合（`codex` コマンドがあり、ログイン済み）は、書いた記事を Codex にレビューさせる：
-事実の誤り・既存の連載との食い違い・[要確認] の漏れ・個人情報・読みにくい箇所。
-指摘を反映してから保存する。Codex が使えない場合は、その旨をコミットメッセージに書く。
-
 ### 出力
 
 1. 作業ブランチにコミットしてプッシュする（main には直接プッシュしない）
    ブログの HTML を作った場合は、`python3 website/deploy.py` で**下書き公開だけ**行い、確認用の URL を報告に入れる。
    `--prod`（本番公開）は Seiya さんの確認なしに実行しない
-2. 完了したら、Seiya さんの携帯へプッシュ通知する（「来週分の下書きができました。[要確認] が N か所あります」など要点1行）
+2. 完了したら、Seiya さんの携帯へプッシュ通知する（「来週の月水金の投稿ができました（note 3本・SNS 3回）。[要確認] が N か所あります」など要点1行）。投稿そのものは、月水金の定期実行（`social/post-prompt.md`）が行う
