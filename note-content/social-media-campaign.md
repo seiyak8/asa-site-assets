@@ -14,6 +14,7 @@
 ## 画像素材
 
 - 使用候補：`assets/social/seiya-profile-note-8.jpg`。既存リポジトリの小島聖矢プロフィール写真から作成し、投稿用コピーではEXIF・GPS・コメント等のメタデータを除去。画像のピクセルデータと色プロファイルは維持。
+- Metricool用の公開画像URL：<https://raw.githubusercontent.com/seiyak8/asa-site-assets/28275ff81abd3b4a1459319b1c9c374d0ba74b49/assets/social/seiya-profile-note-8.jpg>
 - Wikipedia/Wikimedia Commonsの `File:Seiya Kojima.jpg` は「Copyrighted free use」と表示されるが、今回確認できた情報では再利用許諾の具体的な範囲を確定できない。権利者の許諾または明確な利用条件が確認できるまで保存・投稿しない。
 - Google画像検索は画像の利用許可を与えるものではない。Facebook上の写真も投稿者・撮影者の許可が確認できるまで使わない。
 
@@ -68,6 +69,8 @@ https://note.com/seiya8/n/n2af215d82fbe
 | 4〜5日後 | 次の記事予告 | 次の記事予告 | 読者に問いかける短文 | マガジンをフォロー |
 
 新しい記事を公開したら、タイトル・本文・URLが確定してから媒体ごとの文案を作る。未公開記事のURLや内容は断定しない。既存のカレンダーでは、次の候補は12/17の子どもの運動能力シリーズ第2回、1/4の第9話、1/11の第10話。
+
+Note記事の公開を検知して自動でThreadsへ送る設定ではない。Noteに記事を手動公開し、公開後にURLを確定してMetricoolへ予約する。Metricoolは予約時刻になると各SNSへ投稿する。
 
 ## Note収益化への導線
 
