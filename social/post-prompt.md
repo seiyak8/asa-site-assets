@@ -14,7 +14,7 @@
 1. `social/README.md` を読む
 2. バンコク時間の今日の日付で `social/posts/YYYY-MM-DD.md` を開く。なければ通知して終わる
 3. `状態:` が `投稿予約OK` でなければ、投稿せず理由を通知して終わる。`[要確認` が残っていても同じ
-4. Zapier の Metricool ツールが使えるか確かめる。使えなければ「定期実行に Zapier コネクタが付いていない、または Metricool の接続切れ」と通知して終わる
+4. Metricool コネクタ（`mcp__Metricool_Social_Media_Management__*`）が使えるか確かめる。使えなければ「定期実行に Metricool コネクタが付いていない、または接続切れ」と通知して終わる
 
 ### 2. note の公開を確かめる
 
@@ -27,12 +27,14 @@
 1. `social/cards/YYYY-MM-DD.jpg` がなければ `node social/make_cards.js YYYY-MM-DD` で作り、コミット・プッシュする
 2. 画像 URL は `https://raw.githubusercontent.com/seiyak8/asa-site-assets/$(git rev-parse HEAD)/social/cards/YYYY-MM-DD.jpg`。`curl -s -o /dev/null -w '%{http_code}'` で 200 を確かめる
 
-### 4. Metricool で投稿する（Zapier の Schedule Post）
+### 4. Metricool で投稿する（Metricool コネクタの createScheduledPost）
 
-ブランドは Advance Sports Academy。publicationDate は今（数分後）、draft は false、autoPublish は true。媒体ごとに文面が違うので、3回に分けて呼ぶ：
-- Instagram だけ true：text に「## Instagram」欄、media01 に画像 URL
-- Facebook だけ true：text に「## Facebook」欄（{NOTE_URL} を置き換え）、media01 に画像 URL
-- Threads だけ true：text に「## Threads」欄（{NOTE_URL} を置き換え）。画像は付けない（リンクのプレビューを出すため）
+blogId は `8207723`（Advance Sports Academy、タイムゾーン Asia/Bangkok）。date と publicationDate は今から5分後、draft は false、autoPublish は true。媒体ごとに文面が違うので、3回に分けて呼ぶ（providers は1つずつ）：
+- instagram：text に「## Instagram」欄、media に画像 URL、instagramData は {"type":"POST"}
+- facebook：text に「## Facebook」欄（{NOTE_URL} を置き換え）、media に画像 URL、facebookData は {"type":"POST"}
+- threads：text に「## Threads」欄（{NOTE_URL} を置き換え）。画像は付けない（リンクのプレビューを出すため）、threadsData は {}
+
+呼ぶ前に getScheduledPosts でその日の予約を見て、同じ投稿がすでにあれば作らない。
 
 どれかが失敗しても、ほかは続ける。二重投稿を避けるため、再実行の前に `状態:` を確かめる。
 

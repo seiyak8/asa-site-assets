@@ -5,7 +5,7 @@
 
 | 媒体 | アカウント | 投稿のしかた |
 |---|---|---|
-| Instagram | Advance Sports Academy（@advance_sports_academy.th） | Metricool 経由（Zapier の Metricool「Schedule Post」） |
+| Instagram | Advance Sports Academy（@advance_sports_academy.th） | Metricool 経由（Metricool コネクタ） |
 | Facebook | Advance Sports Academy（facebook.com/advancesports.th） | 同上 |
 | Threads | Advance Sports Academy | 同上 |
 | note | Seiya Kojima（note.com/seiya8） | 公式 API がないため、本人が当日中に貼って公開する |
@@ -29,7 +29,7 @@ note の公開確認：`https://note.com/api/v2/creators/seiya8/contents?kind=no
 | note の長文 | 書く（連載・柱B・柱C。`facts-kojima.md` の事実だけ） | レビュー：事実の食い違い・推測の書き足し・読みにくさ |
 | SNS の短文 | 事実確認（note・サイトと食い違いがないか） | 書く：Instagram・Facebook・Threads の文面（日本語＋英語）とハッシュタグ |
 | 画像 | `social/make_cards.js` で文字カードを作り、コミット・プッシュして GitHub の raw URL を得る | 見出しの文言（カードに載せる1〜2行）を提案 |
-| 投稿 | Metricool（Zapier 経由）で3媒体に投稿 | — |
+| 投稿 | Metricool（コネクタ）で3媒体に投稿 | — |
 
 ひとつの原稿を、書いた側と違う方が必ず確認する。どちらかの指摘が残ったまま投稿しない。
 
@@ -57,6 +57,6 @@ note の公開確認：`https://note.com/api/v2/creators/seiya8/contents?kind=no
 
 ## 未接続（本人の対応待ち）
 
-- Zapier に Metricool を接続する（Claude が投稿するために必要）
-- 定期実行「ASA SNS 投稿（月水金）」に、claude.ai の画面で Zapier コネクタを付ける（定期実行はコネクタを自分では付けられない）
+- ~~Metricool の接続~~ 済み（2026-12-10、Claude のコネクタとして接続）
+- 定期実行「ASA SNS 投稿（月水金）」に、claude.ai の画面で Metricool コネクタを付ける（定期実行はコネクタを自分では付けられない）
 - Codex：定期実行の新しい環境では Codex のログインがない。OpenAI の API キーを環境に登録すれば、定期実行でも Codex が動く
