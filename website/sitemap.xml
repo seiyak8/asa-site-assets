@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.asa-th.com/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/" />
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/th/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/ja/class-rhythm.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-rhythm.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/class-rhythm.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-rhythm.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/th/class-rhythm.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-rhythm.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/zh/class-rhythm.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-rhythm.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-rhythm.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/ja/class-elite.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-elite.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/class-elite.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-elite.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/th/class-elite.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-elite.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/zh/class-elite.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-elite.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-elite.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/ja/class-personal.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-personal.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/class-personal.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-personal.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/th/class-personal.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-personal.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/zh/class-personal.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-personal.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-personal.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/ja/class-enjoy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-enjoy.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/class-enjoy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-enjoy.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/th/class-enjoy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-enjoy.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/zh/class-enjoy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-enjoy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-enjoy.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/ja/class-advance.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-advance.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/class-advance.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-advance.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/th/class-advance.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-advance.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/zh/class-advance.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-advance.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-advance.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/ja/class-football.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-football.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/class-football.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-football.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/th/class-football.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-football.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/zh/class-football.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/class-football.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/class-football.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/ja/company.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/company.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/company.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/company.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/company.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/company.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/company.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/company.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/company.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/company.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/company.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/company.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/th/company.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/company.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/company.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/company.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/company.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/company.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/zh/company.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/company.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/company.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/company.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/company.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/company.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/ja/price.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/price.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/price.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/price.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/price.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/price.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/price.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/price.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/price.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/price.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/price.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/price.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/th/price.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/price.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/price.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/price.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/price.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/price.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/zh/price.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/price.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/price.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/price.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/price.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/price.html" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/fitness-test-guide.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/class-guide-by-age.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/kakekko-running-form.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/hyrox-swim-camp-letsasia.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/blog/hyrox-swim-camp-letsasia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/blog/en/hyrox-swim-camp-letsasia.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/blog/th/hyrox-swim-camp-letsasia.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/blog/hyrox-swim-camp-letsasia.html" />
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/en/hyrox-swim-camp-letsasia.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/blog/hyrox-swim-camp-letsasia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/blog/en/hyrox-swim-camp-letsasia.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/blog/th/hyrox-swim-camp-letsasia.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/blog/hyrox-swim-camp-letsasia.html" />
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/th/hyrox-swim-camp-letsasia.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/blog/hyrox-swim-camp-letsasia.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/blog/en/hyrox-swim-camp-letsasia.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/blog/th/hyrox-swim-camp-letsasia.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/blog/hyrox-swim-camp-letsasia.html" />
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/en/</loc>
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/th/</loc>
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/hakuho-charity-cup-report.html</loc>
+    <lastmod>2026-08-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/joy-rhythm-nozomi-event.html</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/kojima-cup-charity.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/blog/kojima-cup-charity.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/blog/en/kojima-cup-charity.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/blog/th/kojima-cup-charity.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/blog/kojima-cup-charity.html" />
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/en/kojima-cup-charity.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/blog/kojima-cup-charity.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/blog/en/kojima-cup-charity.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/blog/th/kojima-cup-charity.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/blog/kojima-cup-charity.html" />
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/th/kojima-cup-charity.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/blog/kojima-cup-charity.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/blog/en/kojima-cup-charity.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/blog/th/kojima-cup-charity.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/blog/kojima-cup-charity.html" />
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/kojima-cup.html</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/multisport-when-to-specialize.html</loc>
+    <lastmod>2026-07-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/blog/bangkok-choosing-lessons.html</loc>
+    <lastmod>2026-07-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/ja/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/faq.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/faq.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/faq.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/faq.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/faq.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/faq.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/faq.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/faq.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/faq.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/faq.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/th/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/faq.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/faq.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/faq.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/faq.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/faq.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/zh/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/faq.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/faq.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/faq.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/faq.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/faq.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/ja/coach.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/coach.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/coach.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/coach.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/coach.html" />
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/coach.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/coach.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/coach.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/coach.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/coach.html" />
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/th/coach.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/coach.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/coach.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/coach.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/coach.html" />
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.asa-th.com/zh/coach.html</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.asa-th.com/ja/coach.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.asa-th.com/coach.html" />
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.asa-th.com/th/coach.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.asa-th.com/zh/coach.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.asa-th.com/coach.html" />
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
