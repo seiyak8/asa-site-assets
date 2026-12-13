@@ -60,3 +60,8 @@ note の公開確認：`https://note.com/api/v2/creators/seiya8/contents?kind=no
 - ~~Metricool の接続~~ 済み（2026-12-10、Claude のコネクタとして接続）
 - 定期実行「ASA SNS 投稿（月水金）」に、claude.ai の画面で Metricool コネクタを付ける（定期実行はコネクタを自分では付けられない）
 - Codex：定期実行の新しい環境では Codex のログインがない。OpenAI の API キーを環境に登録すれば、定期実行でも Codex が動く
+
+
+## 集客リール（火・木・土）
+
+体験レッスン集客用の Instagram リールと Threads 投稿は `social/reels/README.md` を参照。
