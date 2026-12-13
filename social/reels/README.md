@@ -19,6 +19,7 @@ Advance Sports Academy の体験レッスン集客用。note の宣伝（月水�
 - 短いカット4つ前後（1カット約2.8秒）＋最後のカード4.5秒、全体で約15秒・約2.5MB
 - 各カット：英字ラベル → 白い1行 → 紺の斜めバーに大きい文字（*強調*は黄色）→ 英語字幕。0.5秒で順に出る
 - カード：写真＋「ATHLETICS × MULTI-SPORTS」、黄色い枠の見出し、ボタン。1・2話は次回予告、3話は体験レッスン案内
+- 音楽：動画は無音で書き出し、Metricool の予約で Instagram の音源を付ける（instagramData.audioConfiguration.audioId。曲名で検索すると候補の一覧が返る。例 upbeat sports）。シリーズ1〜3話は Giulio Cercato の Let's Go → Level Up → We Fly High
 - **同じ週の3本で、同じクリップ（シーン）を使わない**
 - 字体は Noto Sans JP（`npm pack @fontsource/noto-sans-jp` を展開して FONT_DIR に指定）
 
