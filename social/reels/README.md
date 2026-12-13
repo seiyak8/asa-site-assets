@@ -31,7 +31,12 @@ Advance Sports Academy の体験レッスン集客用。note の宣伝（月水�
 ## 映像リールの作り方
 1. 素材：Google Drive「ASAクラス動画、画像」（id `1as8cgfJ1HRSUUv-hDji0K1BncEeH-Vv8`）。10MB を超える動画は Drive コネクタで落とせないので、Zapier の「Google Drive: Retrieve File」で `hydrate_url` を得て curl で落とす（環境で zapier.com を許可済み）
 2. 素材はスクラッチパッドなどリポジトリの外に置き、`FOOTAGE_DIR` で渡す。**子どもが映る素材と書き出した動画はリポジトリにコミットしない**（公開リポジトリのため）
-3. **顔は必ずぼかす**：顔出しNGの子がいるため、リールに使うクラス映像は全員の顔をぼかしてから使う。`FACE_MODEL_DIR=<モデル> python3 -I social/blur_faces.py <素材> <素材>/blurred IMG_xxxx ...` で、映っている顔をすべて検出してぼかす（誰かを見分けることはしない）。モデルは raw.githubusercontent.com の opencv/opencv_3rdparty（ブランチ dnn_samples_face_detector_20170830 の res10_300x300_ssd_iter_140000.caffemodel）と opencv/opencv の samples/dnn/face_detector/deploy.prototxt。OpenCV は opencv-python-headless 4.10（5.x は Caffe 非対応）。書き出し後は必ずフレームを目で見て、ぼかし漏れがあるシーンは差し替える。書き出しには `FOOTAGE_DIR=<素材>/blurred` を使う
+3. **顔出しNGの子だけぼかす**：ほかの子は保護者の了承を得て投稿している。顔出しNGの子が映るクリップは、次の手順で**その子の顔だけ**をぼかす（ツールは顔を検出して番号を付けるだけで、誰の顔かの照合はしない。どの番号をぼかすかは聖矢さんが決める）
+   - `FACE_MODEL_DIR=<モデル> python3 -I social/face_select_blur.py detect <素材> <作業> IMG_xxxx:使う秒数 ...` → 番号付きの顔一覧 `sheet_IMG_xxxx.jpg`
+   - 一覧を聖矢さんに送り、ぼかす番号を教えてもらう
+   - `python3 -I social/face_select_blur.py blur <作業> <素材>/blurred IMG_xxxx=3,5 IMG_yyyy= ...` → 選んだ顔だけぼかした映像。書き出しは `FOOTAGE_DIR=<素材>/blurred`
+   - 書き出し後、その子の映るシーンを目で見てぼかし漏れがないか確かめる。漏れがあればクリップを差し替える
+   - モデルは raw.githubusercontent.com の opencv/opencv_3rdparty（ブランチ dnn_samples_face_detector_20170830 の res10_300x300_ssd_iter_140000.caffemodel）と opencv/opencv の samples/dnn/face_detector/deploy.prototxt。OpenCV は opencv-python-headless 4.10
 3b. 台本は `social/reels/YYYY-MM-DD.md` の「## シーン（映像）」に `- 秒 | クリップ名 | 開始秒 | 大きい文字 | 小さい文字`（大きい文字の改行は `/`）
 4. `FOOTAGE_DIR=<素材フォルダ> node social/make_footage_reel.js 日付...` → `<素材フォルダ>/out/日付.mp4` と `-cover.jpg`。途中と最後のフレームを目で確認
 5. 書き出しは Drive コネクタの1回の上限（ファイル約7.5MB）より小さくする（今の設定で18秒 約3MB）
