@@ -1,22 +1,37 @@
-# 集客リール（Instagram リール + Threads）
+# 集客（Instagram リール 週3本 + Threads 毎日）
 
-Advance Sports Academy の体験レッスン集客用。note の宣伝（月水金）とは別に、**毎週 火・木・土 19:00（バンコク）** に出す。
+Advance Sports Academy の体験レッスン集客用。note の宣伝（月水金日の 18:17）とは別に出す。
+
+- **Instagram リール**：毎週 火・木・土 19:00（バンコク）。ASA のクラス映像を使う
+- **Threads**：毎日 12:00。1週間7本のクラス配分は「英語リズム体操 1・Enjoy 2・Enjoy Elite 2・Advance 2」
+- **今いちばん伝えること**（2026-12〜）：足が速くなる陸上プログラムに加えて、マルチスポーツプログラムがあること。なぜゴールデンエイジにいろいろなスポーツを経験するとよいのかを、運動経験のない保護者にも分かる言葉で
+- **ターゲット**：1〜12歳。特に6〜10歳（幼稚園年長〜小学校中学年）の保護者
 
 ## 役割分担
 | 担当 | やること |
 |---|---|
-| Codex | 台本（シーン5〜6行）、Instagram キャプション（日本語＋英語）、Threads 文を書く。`social/asa-facts.md` の事実だけを使う |
-| Claude | テーマ決め、事実確認、`node social/make_reel.js 日付` で動画（1080×1920・15秒前後・文字アニメ、無音）と表紙を作る、目で確認、Metricool に予約、反応を見て翌週のテーマに反映 |
-| 聖矢さん | （任意）練習風景や話している動画を撮って `social/footage/` に入れる。子どもの顔が映るものは保護者の許可があるものだけ。BGM を付けたいときは Instagram アプリで追加 |
+| Codex | リールの台本（シーン行）、Instagram キャプション（日本語＋英語）、Threads 7本（`social/threads/YYYY-Www.md`）を書く。`social/asa-facts.md` の事実だけを使う |
+| Claude | テーマ決め、映像クリップ選び、事実確認、動画の書き出し、目で確認、Drive へのアップロード、Metricool に予約 |
+| 聖矢さん | Drive「ASAクラス動画、画像」に新しいクラス映像を足す。子どもの顔が映るものは保護者の許可があるものだけ。BGM を付けたいときは Instagram アプリで追加 |
 
-## 流れ（毎週木曜の定期実行で翌週分を作る）
-1. Claude がテーマを3つ決める（初心者歓迎／クラス紹介／走り方・マルチスポーツ／体験の流れ／送迎・会場／代表の経歴 など、前の週と重ならないように）
-2. Codex が `social/reels/YYYY-MM-DD.md` を書く（形式は既存ファイルと同じ。`codex exec ... </dev/null`）
-3. Claude が `social/asa-facts.md` と照らして直し、`状態: 投稿予約OK` にする
-4. `node social/make_reel.js 日付...` → 途中と最後のフレームを目で確認 → コミット・プッシュ
-5. Metricool（blogId 8207723）に予約：Instagram は type REEL、media に mp4 の raw URL、videoThumbnailUrl に表紙。Threads は文字だけ（申込フォームのリンク付き）。予約前に getScheduledPosts で重複を確認
-6. `状態:` を `予約済み（Metricool）` にしてコミット・プッシュ
+## 映像リールの作り方
+1. 素材：Google Drive「ASAクラス動画、画像」（id `1as8cgfJ1HRSUUv-hDji0K1BncEeH-Vv8`）。10MB を超える動画は Drive コネクタで落とせないので、Zapier の「Google Drive: Retrieve File」で `hydrate_url` を得て curl で落とす（環境で zapier.com を許可済み）
+2. 素材はスクラッチパッドなどリポジトリの外に置き、`FOOTAGE_DIR` で渡す。**子どもが映る素材と書き出した動画はリポジトリにコミットしない**（公開リポジトリのため）
+3. 台本は `social/reels/YYYY-MM-DD.md` の「## シーン（映像）」に `- 秒 | クリップ名 | 開始秒 | 大きい文字 | 小さい文字`（大きい文字の改行は `/`）
+4. `FOOTAGE_DIR=<素材フォルダ> node social/make_footage_reel.js 日付...` → `<素材フォルダ>/out/日付.mp4` と `-cover.jpg`。途中と最後のフレームを目で確認
+5. 書き出しは Drive コネクタの1回の上限（ファイル約7.5MB）より小さくする。超えたらシーンを短くする
+6. Drive「リール動画 from claude」（id `1F7_-OhYSAn15cqWruAul62GjHj_8DJyb`）にアップロードし、「リンクを知っている全員が閲覧可」にする（Metricool が取り込むのに必要）
+7. Metricool（blogId 8207723）に予約：Instagram は type REEL、media と videoThumbnailUrl に Drive のリンク。予約前に getScheduledPosts で重複を確認
+8. `状態:` を `予約済み（Metricool）` にしてコミット・プッシュ
+
+文字だけのリール（`node social/make_reel.js`）は、映像がないときの予備。
+
+## 素材メモ（2026-11 撮影分）
+- 陸上：IMG_9372（体育館のハードル走）、9369（ジャンプ）、9317・9156（体育館で走る）、8896（屋外のスタート）、8916（公園で走る）
+- マルチスポーツ：8996・8971（サッカー）、8895（リングのアジリティ）、9342（ラダーとコーン）、9316（マットで体操のブリッジ）
+- 英語リズム体操：9272（1〜3歳と保護者）
 
 ## 守ること
-- 子どもの顔・名前は出さない。料金や人数は `asa-facts.md` にある数字だけ
+- 子どもの名前は出さない。料金や人数は `asa-facts.md` にある数字だけ
 - 結果の約束（「必ず速くなる」）、他スクールとの比較はしない
+- 「今月はサッカー」のように、確認していない今月の種目は書かない

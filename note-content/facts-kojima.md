@@ -42,4 +42,7 @@
 - 引退の理由（本人）：条件の良いオファーが来なくなったことと、体力的な限界を感じ始めていたこと。事業も始めていたので「辞めるなら今だ」ときっぱり辞めた
 - 2025年12月 Gorudo Sentai Co., Ltd. 設立、ASA 運営（asa-th.com）
 - KOJIMA CUP 2026（9/20、Versus Stadium）：18チーム・来場800名。優勝 Chang Baan ACS に宇賀神カップ出場権（サイトの大会報告）
+- プロ1年目のクラブはシラチャ・スズキFC（Sriracha Suzuki FC）。KOJIMA CUP 初代王者 Chang Baan ACS（Assumption Sriracha）も同じシラチャの街（サイトの大会報告 kojima-cup-2026-report.html）
+- KOJIMA CUP：タイへの恩返しとして立ち上げた U-12 大会。優勝チームに宇賀神カップ（10/24・25、埼玉・レッズランド）出場権と5日間の日本遠征。遠征費用は東京HAKUHOライオンズクラブが募金活動。宇賀神カップの結果はサイト未報告 [要確認]
+- 2012年、22歳でタイへ（サイト kojima-cup.html）
 - 弟の小島秀仁もプロサッカー選手（Wikipedia。記事に書いてよい：本人回答 2026-12-08）
