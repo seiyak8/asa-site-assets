@@ -47,7 +47,7 @@ def detector():
             net.setInput(cv2.dnn.blobFromImage(cv2.resize(img[y:y + hh, x:x + ww], (300, 300)), 1.0, (300, 300), (104, 177, 123)))
             for d in net.forward()[0, 0]:
                 if d[2] < thr: continue
-                b = [x + d[3] * ww, y + d[4] * hh, x + d[5] * ww, y + d[6] * hh, float(d[2])]
+                b = [float(x + d[3] * ww), float(y + d[4] * hh), float(x + d[5] * ww), float(y + d[6] * hh), float(d[2])]
                 bw, bh = b[2] - b[0], b[3] - b[1]
                 if 10 <= bw <= w * 0.5 and 10 <= bh and 0.5 < bh / bw < 2.2:
                     out.append(b)
