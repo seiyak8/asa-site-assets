@@ -40,6 +40,7 @@
 
 - 日本人初の大卒タイリーガー（asa-th.com）
 - 引退の理由（本人）：条件の良いオファーが来なくなったことと、体力的な限界を感じ始めていたこと。事業も始めていたので「辞めるなら今だ」ときっぱり辞めた
+- ASA のスタート：2023年11月4日（バンコクFC在籍中・現役のころ）。コーチ3人、生徒4人から（本人回答 2026-12-17）。2026年4月時点で在籍96名（asa-th.com）
 - 2025年12月 Gorudo Sentai Co., Ltd. 設立、ASA 運営（asa-th.com）
 - KOJIMA CUP 2026（9/20、Versus Stadium）：18チーム・来場800名。優勝 Chang Baan ACS に宇賀神カップ出場権（サイトの大会報告）
 - プロ1年目のクラブはシラチャFC（Sriracha Suzuki FC）。KOJIMA CUP 初代王者 Chang Baan ACS（Assumption Sriracha）も同じシラチャの街（サイトの大会報告 kojima-cup-2026-report.html）
