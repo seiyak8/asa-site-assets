@@ -29,7 +29,7 @@
 - 見学OK（事前にLINEで連絡）
 
 ## 会場
-- Future Steps Bangkok、Wells International School（トンロー校）、Hybrid Football Field など。曜日・クラスで異なる
+- Future Steps International School（Football Court／Indoorgym）、Future Steps Bangkok、Wells International School（トンロー校）。曜日・クラスで異なる
 
 ## 申し込み・問い合わせ
 - 体験申込フォーム（約1分）：https://forms.gle/8dDrMyZddUzj8MBp8
