@@ -26,7 +26,7 @@ function readCard(date) {
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 function html({ title, sub, label }) {
-  return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+  return `<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><style>
   * { margin: 0; box-sizing: border-box; }
   body { width: 1080px; height: 1350px; background: #0B0F14; color: #fff;
          font-family: "IPAPGothic", "IPAGothic", sans-serif; position: relative; overflow: hidden; }
@@ -36,8 +36,8 @@ function html({ title, sub, label }) {
   .wrap { position: absolute; left: 110px; right: 110px; top: 300px; }
   .label { display: inline-block; background: #FF6B35; color: #fff; font-size: 38px; font-weight: bold;
            padding: 14px 30px; border-radius: 999px; letter-spacing: .04em; }
-  h1 { margin-top: 64px; font-size: 96px; line-height: 1.32; font-weight: bold; letter-spacing: .02em; }
-  p { margin-top: 48px; font-size: 46px; line-height: 1.6; color: #BFE9F2; }
+  h1 { margin-top: 64px; font-size: 96px; line-height: 1.32; font-weight: bold; letter-spacing: .02em; word-break: auto-phrase; }
+  p { word-break: auto-phrase; margin-top: 48px; font-size: 46px; line-height: 1.6; color: #BFE9F2; }
   .foot { position: absolute; left: 110px; right: 110px; bottom: 96px; display: flex;
           justify-content: space-between; align-items: flex-end; border-top: 3px solid #1BAFC9; padding-top: 36px; }
   .brand { font-size: 40px; font-weight: bold; letter-spacing: .06em; }
