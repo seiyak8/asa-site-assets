@@ -408,6 +408,10 @@ p, li, dd, dt, figcaption,
 }
 .hero-title .row:nth-child(2) > span { animation-delay: .12s; }
 @keyframes rise { to { transform: translateY(0); } }
+/* アニメーションを止める設定（視差効果を減らす）では、ずらした初期位置のまま隠れないよう最初から表示する */
+@media (prefers-reduced-motion: reduce) {
+  .hero-title .row > span { transform: none; }
+}
 
 /* 「夢中」= グラデーション文字(.grad-text共通定義で適用) */
 
