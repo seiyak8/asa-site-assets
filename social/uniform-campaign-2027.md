@@ -1,6 +1,6 @@
 # EGO Sport × ASA ｜ Buy 1 Get 1 Free
 
-下書き。各言語のリンクは、キャンペーンページの公開後に使用します。ご注文はリンク先の申し込みフォームのみで受け付けます。配信日はタイ時間です。
+下書き。各言語のリンクは、キャンペーンページの公開後に使用します。ご注文はリンク先の申し込みフォームのみで受け付けます。配信日はタイ時間です。Instagram の投稿文ではURLを押せないため、公開前にプロフィールのリンクをキャンペーンページに変えてください。リマインドをInstagramに出すときは、URLの行を「プロフィールのリンクから」に替えます。
 
 ## 日本語
 
@@ -25,7 +25,7 @@ https://www.asa-th.com/ja/uniform-campaign-2027.html
 
 EGO Sport × ASA の新しいユニフォームができました。既存会員の方は、黒と白の上下2セットを 1,000 THB でご注文いただけます。
 
-黒1セット＋白1セット。どちらもシャツとパンツのセットです。通常は1セット 1,000 THB です。
+黒1セット＋白1セット。どちらもシャツとパンツのセットで、パンツは2セットとも黒です。通常は1セット 1,000 THB です。
 
 ⭕ 2セットとも兄の分
 ❌ 兄と弟で1セットずつ
@@ -38,8 +38,7 @@ EGO Sport × ASA の新しいユニフォームができました。既存会員
 対象は2026年12月31日までにご入会の会員の方。2027年1月以降にご入会の方は、入会金に2セットが含まれています。こちらの2セットのみのお渡しで、1,000 THB で2セットを追加購入することはできません。
 
 2027年1月1日（金）〜1月31日（日）まで（タイ時間）
-お申し込みは以下のページのフォームからのみ受け付けます。
-https://www.asa-th.com/ja/uniform-campaign-2027.html
+お申し込みは、プロフィールのリンク先のページにあるフォームからのみ受け付けます。
 
 #AdvanceSportsAcademy #EGOSport #バンコク
 ```
@@ -85,7 +84,7 @@ Our new original uniform is here. Buy 1 set, get 1 free.
 
 Meet the new EGO Sport × ASA uniform. Current members can order two full sets, one black and one white, for 1,000 THB.
 
-Each set includes a shirt and shorts. The regular price is 1,000 THB for one set.
+Each set includes a shirt and shorts. The shorts are black in both sets. The regular price is 1,000 THB for one set.
 
 ⭕ Both sets for the older brother
 ❌ One set for him and one for his younger brother
@@ -98,8 +97,7 @@ For two siblings, that’s 2 orders and 4 sets for 2,000 THB in total. The same 
 Who can order?
 Members who joined on or before 31 December 2026. If you join from January 2027, 2 sets are already included in your registration fee. You receive only those 2 sets and cannot buy 2 additional sets for 1,000 THB.
 
-Order from 1 to 31 January 2027 (Thailand time) using the form on this page only.
-https://www.asa-th.com/uniform-campaign-2027.html
+Order from 1 to 31 January 2027 (Thailand time). Orders are accepted through the form only. Tap the link in our profile.
 
 #AdvanceSportsAcademy #EGOSport #Bangkok
 ```
@@ -142,7 +140,7 @@ https://www.asa-th.com/th/uniform-campaign-2027.html
 ยูนิฟอร์มใหม่ของ ASA มาแล้ว ซื้อ 1 ชุด แถมฟรี 1 ชุด
 
 พบกับยูนิฟอร์มใหม่ EGO Sport × ASA สมาชิกปัจจุบันสั่งได้ 2 ชุด (เสื้อและกางเกง) สีดำ 1 ชุดและสีขาว 1 ชุด ในราคา 1,000 บาท
-ราคาปกติชุดละ 1,000 บาท
+กางเกงเป็นสีดำทั้ง 2 ชุด ราคาปกติชุดละ 1,000 บาท
 
 ⭕ พี่ชายได้ทั้ง 2 ชุด
 ❌ พี่ชาย 1 ชุด น้องชาย 1 ชุดในคำสั่งซื้อเดียวกัน
@@ -155,8 +153,7 @@ https://www.asa-th.com/th/uniform-campaign-2027.html
 ใครใช้สิทธิ์ได้บ้าง?
 สมาชิกที่สมัครภายในวันที่ 31 ธันวาคม 2026 สำหรับผู้ที่สมัครตั้งแต่มกราคม 2027 ค่าแรกเข้ารวมยูนิฟอร์ม 2 ชุดแล้ว โดยจะได้รับเฉพาะ 2 ชุดนี้ และไม่สามารถซื้อเพิ่มอีก 2 ชุดในราคา 1,000 บาทได้
 
-เปิดรับวันที่ 1–31 มกราคม 2027 (เวลาไทย) สั่งผ่านแบบฟอร์มในหน้านี้เท่านั้น
-https://www.asa-th.com/th/uniform-campaign-2027.html
+เปิดรับวันที่ 1–31 มกราคม 2027 (เวลาไทย) สั่งผ่านแบบฟอร์มเท่านั้น กดลิงก์ที่หน้าโปรไฟล์ของเราได้เลย
 
 #AdvanceSportsAcademy #EGOSport #กรุงเทพ
 ```

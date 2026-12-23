@@ -8,6 +8,11 @@
 [data-uniform-period="before"] .uniform-before,
 [data-uniform-period="closed"] .uniform-closed { display: inline-flex; }
 
+/* After 31 January the offer is replaced by a short notice. */
+.uniform-ended, [data-uniform-period="closed"] .uniform-offer { display: none; }
+[data-uniform-period="closed"] .uniform-ended { display: block; }
+.uniform-page p.uniform-ended { margin-bottom: 1.1rem; }
+
 .uniform-strip {
   display: block;
   background: var(--text);
@@ -31,6 +36,16 @@
 
 .uniform-page { --sec-pad: clamp(2.5rem, 5vw, 4.5rem); --wrap: 990px; }
 .uniform-page .page-hero { padding-block: calc(75px + var(--sec-pad)) var(--sec-pad); }
+.mobile-cta .m-off {
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  padding: 1.05rem .5rem calc(1.05rem + env(safe-area-inset-bottom));
+  background: var(--line);
+  color: var(--text);
+  font-weight: 800;
+  font-size: .92rem;
+}
 .uniform-hero {
   --wrap: 1180px;
   position: relative;
@@ -98,4 +113,8 @@
   .uniform-dates { font-size: .94rem; }
   .uniform-page .plan-title { font-size: 1.06rem; }
   .uniform-pair { gap: .4rem; }
+}
+@media (max-width: 374px) {
+  .uniform-hero { grid-template-columns: minmax(0, 1fr); }
+  .uniform-hero h1 { font-size: 1.2rem; overflow-wrap: anywhere; }
 }
