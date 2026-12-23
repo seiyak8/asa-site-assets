@@ -9,6 +9,7 @@ are uploaded; the photos stay as they are.
 
     python3 website/deploy.py            # preview: prints a draft URL, the live site is untouched
     python3 website/deploy.py --prod     # publishes to www.asa-th.com
+    ... --drop=/assets/img/old.jpg       # also takes that file off the site (repeatable)
 
 Before anything is sent it lists the files that will change. A file that
 the live site changed after this folder was last synced shows up there too,
@@ -60,6 +61,7 @@ def local_files():
 
 def main():
     prod = "--prod" in sys.argv
+    drop = [a[len("--drop="):] for a in sys.argv if a.startswith("--drop=")]
     live = {f["path"]: f["sha"] for f in call("GET", f"/sites/{SITE_ID}/files")}
     local = local_files()
 
@@ -73,6 +75,11 @@ def main():
         if live.get(path) != sha:
             changed.append(("new" if path not in live else "changed", path))
         files[path] = sha
+    for path in drop:
+        if path in local or path not in live:
+            sys.exit(f"--drop={path}: still in this folder, or not on the live site; stopped.")
+        del files[path]
+        changed.append(("removed", path))
 
     if not changed:
         print("Nothing differs from the live site.")
