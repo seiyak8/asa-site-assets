@@ -1,10 +1,8 @@
 /* Leave the full dates and the form links available without JavaScript. */
-.uniform-before, .uniform-closed, .uniform-bar .uniform-open,
+.uniform-closed, .uniform-bar .uniform-open,
 [data-uniform-period] .uniform-fallback,
-[data-uniform-period="before"] .uniform-open,
 [data-uniform-period="closed"] .uniform-open { display: none; }
 [data-uniform-period="open"] .uniform-bar .uniform-open,
-[data-uniform-period="before"] .uniform-before,
 [data-uniform-period="closed"] .uniform-closed { display: inline-flex; }
 
 /* After 31 January the offer is replaced by a short notice. */

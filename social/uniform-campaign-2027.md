@@ -14,7 +14,7 @@
 ❌ 兄と弟で1セットずつ
 
 ご兄弟はお一人ずつご注文ください。他の割引との併用はできません。
-2027年1月1日〜31日（タイ時間）に、こちらのフォームからお申し込みください。
+2027年1月31日（日・タイ時間）までに、こちらのフォームからお申し込みください。
 https://www.asa-th.com/ja/uniform-campaign-2027.html
 ```
 
@@ -37,7 +37,7 @@ EGO Sport × ASA の新しいユニフォームができました。既存会員
 
 対象は2026年12月31日までにご入会の会員の方。2027年1月以降にご入会の方は、入会金に2セットが含まれています。こちらの2セットのみのお渡しで、1,000 THB で2セットを追加購入することはできません。
 
-2027年1月1日（金）〜1月31日（日）まで（タイ時間）
+2027年1月31日（日）まで（タイ時間）
 お申し込みは、プロフィールのリンク先のページにあるフォームからのみ受け付けます。
 
 #AdvanceSportsAcademy #EGOSport #バンコク
@@ -73,7 +73,7 @@ https://www.asa-th.com/ja/uniform-campaign-2027.html
 Joined ASA by 31 Dec 2026? Get 2 EGO Sport × ASA sets, one black and one white, for 1,000 THB.
 ⭕ Same child, size, name and number
 ❌ One set per sibling
-Order by form only, 1–31 Jan 2027 (Thailand time).
+Order by form only, until 31 Jan 2027 (Thailand time).
 https://www.asa-th.com/uniform-campaign-2027.html
 ```
 
@@ -97,7 +97,7 @@ For two siblings, that’s 2 orders and 4 sets for 2,000 THB in total. The same 
 Who can order?
 Members who joined on or before 31 December 2026. If you join from January 2027, 2 sets are already included in your registration fee. You receive only those 2 sets and cannot buy 2 additional sets for 1,000 THB.
 
-Order from 1 to 31 January 2027 (Thailand time). Orders are accepted through the form only. Tap the link in our profile.
+Order by 31 January 2027 (Thailand time). Orders are accepted through the form only. Tap the link in our profile.
 
 #AdvanceSportsAcademy #EGOSport #Bangkok
 ```
@@ -130,7 +130,7 @@ https://www.asa-th.com/uniform-campaign-2027.html
 ยูนิฟอร์มใหม่ EGO Sport × ASA สีดำ 1 ชุด สีขาว 1 ชุด รวม 1,000 บาท เฉพาะสมาชิกที่สมัครภายใน 31 ธ.ค. 2026
 ⭕ เด็กคนเดียวกัน ไซส์ ชื่อ และหมายเลขเดียวกัน
 ❌ แบ่งให้พี่น้องคนละชุด
-สั่งผ่านแบบฟอร์มเท่านั้น 1–31 ม.ค. 2027 (เวลาไทย)
+สั่งผ่านแบบฟอร์มเท่านั้น ถึง 31 ม.ค. 2027 (เวลาไทย)
 https://www.asa-th.com/th/uniform-campaign-2027.html
 ```
 
@@ -153,7 +153,7 @@ https://www.asa-th.com/th/uniform-campaign-2027.html
 ใครใช้สิทธิ์ได้บ้าง?
 สมาชิกที่สมัครภายในวันที่ 31 ธันวาคม 2026 สำหรับผู้ที่สมัครตั้งแต่มกราคม 2027 ค่าแรกเข้ารวมยูนิฟอร์ม 2 ชุดแล้ว โดยจะได้รับเฉพาะ 2 ชุดนี้ และไม่สามารถซื้อเพิ่มอีก 2 ชุดในราคา 1,000 บาทได้
 
-เปิดรับวันที่ 1–31 มกราคม 2027 (เวลาไทย) สั่งผ่านแบบฟอร์มเท่านั้น กดลิงก์ที่หน้าโปรไฟล์ของเราได้เลย
+เปิดรับถึงวันที่ 31 มกราคม 2027 (เวลาไทย) สั่งผ่านแบบฟอร์มเท่านั้น กดลิงก์ที่หน้าโปรไฟล์ของเราได้เลย
 
 #AdvanceSportsAcademy #EGOSport #กรุงเทพ
 ```
